@@ -5,7 +5,6 @@
 Xwiggy is a web-based food ordering system that allows users to browse menus, add items to cart, and place orders online. The project demonstrates a full-stack workflow using modern web technologies.
 
 ---
-
 🚀 Features
 
 * 👤 User Registration & Login
